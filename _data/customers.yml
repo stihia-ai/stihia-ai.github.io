@@ -4,10 +4,19 @@
 # intrinsic size, used only to reserve space and avoid layout shift.
 # brightness (optional, default 1.6) lifts a logo in its grayscale resting
 # state; raise it for logos whose colours go dark gray, e.g. saturated red.
+# scale (optional, default 1) resizes a logo against the strip height, to even
+# out optical weight between compact marks and wide wordmarks.
 #
 #   Markup:     {% include customer-logos.html %}
 title: Trusted by
 items:
+  - name: A1 Bulgaria
+    url: https://www.a1.bg/
+    logo: /assets/img/clients/a1-logo.png
+    width: 232
+    height: 240
+    brightness: 4
+    scale: 1.25
   - name: Dreamix
     url: https://dreamix.eu
     logo: /assets/img/clients/dreamix-logo.svg

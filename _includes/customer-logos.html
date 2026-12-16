@@ -18,7 +18,7 @@
           width="{{ customer.width }}"
           height="{{ customer.height }}"
           loading="lazy"
-          {% if customer.brightness %}style="--logo-brightness: {{ customer.brightness }}"{% endif %}
+          {% if customer.brightness or customer.scale %}style="{% if customer.brightness %}--logo-brightness: {{ customer.brightness }};{% endif %}{% if customer.scale %} --logo-scale: {{ customer.scale }};{% endif %}"{% endif %}
         />
       </a>
     </li>
